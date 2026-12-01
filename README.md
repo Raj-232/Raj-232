@@ -19,27 +19,6 @@
 
 Full Stack Software Developer with expertise in building **scalable**, **high-performance applications** using modern technologies. Passionate about **cloud-native development**, **big data processing**, and **AI/ML integration**. Strong advocate for **clean code**, **performance optimization**, and **secure software design**.
 
-## 💼 Professional Experience
-
-### **Full Stack Software Developer** | Zaga Open Source Pvt Ltd
-*Jun 2024 - Present | Kovilpatti, India*
-
-- Designed and implemented **Data Mesh Architecture** using OpenTelemetry, Kafka, Hive, Iceberg, MiniO, Trino, and Redis
-- Developed **real-time observability platform** with tracing, logging, and metrics collection
-- Built high-performance data ingestion framework using **FastAPI**
-- Engineered **React-based frontend** for infrastructure monitoring and analytics dashboards
-- Implemented **RBAC** for data access management using Trino and Iceberg
-- Led **Kubernetes, Docker, Helm, and OpenShift** deployments
-- Developed **AI/ML models** for anomaly detection using Isolation Forest and Hugging Face
-- Implemented **RAG pipeline** with GPT-2 and Milvus vector database
-
-### **Software Development Engineer Intern** | Icario Technologies
-*Sep 2023 - Feb 2024 | Tirunelveli, India*
-
-- Developed user interfaces using **React.js**
-- Built **RESTful APIs** with Node.js, MongoDB, and SQL
-- Collaborated with designers and backend developers
-- Participated in **agile methodologies** and code reviews
 
 ## 🛠️ Technical Skills
 
