@@ -6,9 +6,7 @@
 
 **Full Stack Software Developer** | **Cloud Native** | **AI/ML Enthusiast**
 
-[![Email](https://img.shields.io/badge/Email-aaraj232@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aaraj232@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/anandharaj-a-821029229/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://portfolio-2-0-0gr5.onrender.com)
+[![Email](https://img.shields.io/badge/Email-nexovue@nexovue.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nexovue@nexovue.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Raj-232)
 
 *Building scalable, high-performance applications with modern technologies*
@@ -97,7 +95,7 @@ Kubernetes environment monitoring with real-time dashboards using Apache Superse
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail)](mailto:aaraj232@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail)](mailto:nexovue@nexovue.com)
 
 </div>
 
