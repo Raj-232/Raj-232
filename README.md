@@ -97,9 +97,7 @@ Kubernetes environment monitoring with real-time dashboards using Apache Superse
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anandharaj-a-821029229/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail)](mailto:aaraj232@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-green?style=for-the-badge&logo=google-chrome)]([https://your-portfolio.com](https://portfolio-2-0-0gr5.onrender.com))
 
 </div>
 
@@ -111,7 +109,7 @@ Kubernetes environment monitoring with real-time dashboards using Apache Superse
 
 **Open to new opportunities and collaborations!**
 
-⭐ *From [Anandharaj A](https://github.com/your-username)*
+⭐ *From [Anandharaj A](https://github.com/Raj-232)*
 
 </div>
 
